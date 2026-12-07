@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo | Asistente IA</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido</a>
+
+  <!-- Encabezado exacto al boceto 3: "< 🤖 Asistente [IA]" + botón A+ -->
+  <header class="app-header">
+    <div class="container header-s3">
+      <div class="s3-left">
+        <a href="./index.html" class="back-arrow" aria-label="Volver al inicio">&lsaquo;</a>
+        <span aria-hidden="true" class="bot-avatar">🤖</span>
+        <h1>Asistente</h1>
+        <span class="ia-tag-header">IA</span>
+      </div>
+      <button type="button" class="btn-a-plus" id="btn-a-plus" aria-pressed="false" aria-label="Aumentar tamaño de texto">A+</button>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content">
+    <!-- Banner exacto al boceto 3: "ℹ️ Soy un asistente con IA, puedo cometer errores" + X + Simulación de IA -->
+    <div class="ai-notice-box" id="ai-notice" role="region" aria-label="Aviso de Inteligencia Artificial">
+      <p>
+        <span aria-hidden="true">ℹ️</span>
+        <strong>Simulación de IA:</strong> Soy un asistente con IA, puedo cometer errores. Revisa antes de decidir.
+      </p>
+      <button type="button" class="close-notice" id="btn-close-notice" aria-label="Cerrar aviso">✕</button>
+    </div>
+    <p class="privacy-line">🔒 Tus documentos solo los ves tú · <button type="button" class="btn-link-sm" id="btn-privacidad">Gestionar</button></p>
+
+    <div id="status-announcer" class="status-banner" role="status" aria-live="polite"></div>
+
+    <!-- Tarjeta HABILIDADES exacta al boceto 3: HABILIDADES | ✏️ Editar + chips (Ventas) (Atención) (+) -->
+    <section aria-labelledby="hab-heading" class="card skills-box">
+      <div class="skills-top">
+        <h2 id="hab-heading">HABILIDADES</h2>
+        <button type="button" class="btn-link-sm" id="btn-editar-hab">✏️ Editar</button>
+      </div>
+      <div class="skills-chips" id="skills-wrap">
+        <span class="hab-pill">Ventas</span>
+        <span class="hab-pill">Atención</span>
+        <button type="button" class="hab-pill hab-plus" id="btn-plus-hab" aria-label="Agregar habilidad">+</button>
+      </div>
+    </section>
+
+    <!-- Chat exacto al boceto 3 -->
+    <section aria-label="Chat con el asistente" class="chat-area">
+      <div id="chat-stream" class="chat-stream" aria-live="polite">
+        <!-- Burbuja usuario derecha exacta al boceto 3 -->
+        <div class="bubble-user">
+          <p>¿En qué otro sector puedo trabajar?</p>
+        </div>
+
+        <!-- Burbuja IA izquierda exacta al boceto 3: "Estos sectores son compatibles" + [Banca] [Seguros] + [Ver 20 ofertas] -->
+        <article class="bubble-ai">
+          <p class="bubble-heading">Estos sectores son compatibles</p>
+
+          <div class="sectors-two-col">
+            <div class="sector-box">
+              <img src="./assets/banca.jpg" alt="Sector Banca" class="sector-thumb">
+              <h3>🏛️ Banca</h3>
+              <p class="sector-why">Por tu trato directo con clientes y ventas.</p>
+            </div>
+            <div class="sector-box">
+              <img src="./assets/seguros.jpg" alt="Sector Seguros" class="sector-thumb">
+              <h3>🛡️ Seguros</h3>
+              <p class="sector-why">Por tu experiencia asesorando personas.</p>
+            </div>
+          </div>
+
+          <p class="glosario-claro"><strong>En lenguaje claro:</strong> "Gestión de stakeholders" significa coordinar y comunicarte bien con clientes y equipo.</p>
+
+          <!-- Botón principal 10% Violeta exacto al boceto 3: "Ver 20 ofertas" -->
+          <a href="./index.html" class="btn btn-primary btn-full">Ver 20 ofertas</a>
+        </article>
+
+        <!-- Botones debajo de la burbuja exactos al boceto 3: [ÚTIL] [No es esto] + Corregir y 🔊 -->
+        <div class="fb-row">
+          <button type="button" class="fb-pill" data-fb="util">ÚTIL</button>
+          <button type="button" class="fb-pill" data-fb="no">No es esto</button>
+          <button type="button" class="fb-pill" data-fb="corregir">Corregir</button>
+          <button type="button" class="fb-pill" id="btn-leer-voz" aria-label="Escuchar respuesta en voz alta">🔊</button>
+        </div>
+      </div>
+
+      <!-- Chips rápidos + Búsqueda manual -->
+      <div class="quick-links-row">
+        <button type="button" class="chip-pill" id="btn-req-cumplo">¿Qué requisitos cumplo?</button>
+        <a href="./index.html" class="chip-pill">Búsqueda manual</a>
+      </div>
+
+      <!-- Barra inferior exacta al boceto 3: [Escribe o habla] + botón circular micrófono (10% Violeta) -->
+      <form id="chat-form" class="voice-input-row">
+        <label for="chat-input" class="visually-hidden">Escribe o habla</label>
+        <input type="text" id="chat-input" placeholder="Escribe o habla" autocomplete="off">
+        <button type="button" class="mic-circle-btn" id="btn-mic" aria-label="Hablar por micrófono">🎤</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Menú inferior fijo exacto al boceto 3: Ofertas | Cursos | Postulaciones | Perfil -->
+  <footer class="bottom-nav-bar">
+    <nav class="bottom-nav" aria-label="Menú principal">
+      <a href="./index.html" class="nav-tab">
+        <span aria-hidden="true">💼</span>
+        <span>Ofertas</span>
+      </a>
+      <a href="./index.html#cursos" class="nav-tab">
+        <span aria-hidden="true">🎓</span>
+        <span>Cursos</span>
+      </a>
+      <a href="./oferta.html" class="nav-tab">
+        <span aria-hidden="true">📄</span>
+        <span>Postulaciones</span>
+      </a>
+      <a href="./asistente.html" class="nav-tab active" aria-current="page">
+        <span aria-hidden="true">👤</span>
+        <span>Perfil</span>
+      </a>
+    </nav>
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

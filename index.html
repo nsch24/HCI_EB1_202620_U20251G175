@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo | Inicio</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido</a>
+
+  <!-- Encabezado exacto al boceto 1: Avatar + "HOLA ANA / CONECTA EMPLEO" + Notificación (1) y Campana -->
+  <header class="app-header">
+    <div class="container header-s1">
+      <div class="s1-user">
+        <img src="./assets/avatar.jpg" alt="Foto de perfil de Ana" class="avatar-circle">
+        <div>
+          <h1>HOLA ANA</h1>
+          <p class="header-sub">CONECTA EMPLEO</p>
+        </div>
+      </div>
+      <div class="s1-notif" aria-label="1 notificación nueva">
+        <span class="notif-badge">1</span>
+        <span aria-hidden="true" class="bell-icon">🔔</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content">
+    <div id="status-announcer" class="status-banner" role="status" aria-live="polite"></div>
+
+    <!-- Buscador exacto al boceto: lupa + "BUSCAR CARGO, EMPRESA..." -->
+    <section aria-label="Buscador de ofertas">
+      <div class="search-pill">
+        <label for="search-input" class="visually-hidden">Buscar cargo, empresa</label>
+        <span aria-hidden="true" class="search-icon">🔍</span>
+        <input type="search" id="search-input" placeholder="BUSCAR CARGO, EMPRESA..." autocomplete="off">
+      </div>
+
+      <!-- Chips horizontales exactos al boceto: PRÁCTICAS | PRIMER EMPLEO | HÍBRIDO -->
+      <div class="chips-row" role="group" aria-label="Filtros rápidos">
+        <button type="button" class="chip-pill active" data-filter="practicas" aria-pressed="true">PRÁCTICAS</button>
+        <button type="button" class="chip-pill" data-filter="primer-empleo" aria-pressed="false">PRIMER EMPLEO</button>
+        <button type="button" class="chip-pill" data-filter="hibrido" aria-pressed="false">HÍBRIDO</button>
+      </div>
+    </section>
+
+    <!-- Tarjeta Perfil exacta al boceto: ícono usuario + "Tu Perfil 70 %" + ">" + barra + "PASO 3 de 4" -->
+    <section aria-labelledby="perfil-heading" class="card card-perfil">
+      <div class="perfil-top">
+        <div class="perfil-title-wrap">
+          <span aria-hidden="true">👤</span>
+          <h2 id="perfil-heading">Tu Perfil 70 %</h2>
+        </div>
+        <button type="button" class="arrow-btn" id="btn-perfil-step" aria-label="Ver paso 3 de 4 del perfil">&rsaquo;</button>
+      </div>
+      <div class="progress-bar-box" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="Tu perfil al 70%">
+        <div class="progress-bar-fill" style="width: 70%;"></div>
+      </div>
+      <p class="paso-text">PASO 3 de 4</p>
+    </section>
+
+    <!-- Sección Recomendaciones exacta al boceto: "RECOMENDACIONES PARA TI" -->
+    <section aria-labelledby="rec-heading" class="rec-section">
+      <h2 id="rec-heading" class="section-label">RECOMENDACIONES PARA TI</h2>
+
+      <div class="cards-grid" id="offers-list">
+        <!-- Tarjeta exacta al boceto 1: Logo + PRACTICANTE MARKETING | 1200 | Híbrido | [✕ No me INTERESA] [Postular] | sugerido por IA -->
+        <article class="card offer-card" data-category="practicas hibrido" data-title="practicante marketing marka">
+          <div class="offer-row-top">
+            <img src="./assets/logo-marka.png" alt="Logo de Marka" class="offer-logo">
+            <h3>PRACTICANTE MARKETING</h3>
+          </div>
+
+          <div class="offer-row-meta">
+            <span>💵 1200</span>
+            <span>🏢 Híbrido</span>
+          </div>
+
+          <div class="offer-row-btns">
+            <button type="button" class="btn btn-dismiss" id="btn-no-interesa">✕ No me INTERESA</button>
+            <a href="./oferta.html" class="btn btn-primary">Postular</a>
+          </div>
+
+          <p class="sugerido-ia">sugerido por IA</p>
+        </article>
+      </div>
+
+      <!-- Opción para restaurar si presiona "No me INTERESA" (Control del usuario H3) -->
+      <div id="undo-banner" class="undo-bar" hidden>
+        <span>Oferta ocultada.</span>
+        <button type="button" class="btn-link" id="btn-undo">Deshacer</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Botón flotante exacto al boceto 1: [¿Te Ayudo?] + círculo [✨ IA] -->
+  <a href="./asistente.html" class="fab-group" aria-label="Abrir asistente con IA: ¿Te Ayudo?">
+    <span class="fab-pill-text">¿Te Ayudo?</span>
+    <span class="fab-circle-ia">✨<br>IA</span>
+  </a>
+
+  <!-- Menú inferior fijo exacto al boceto: OFERTAS | CURSOS | POSTULACIONES | PERFIL -->
+  <footer class="bottom-nav-bar">
+    <nav class="bottom-nav" aria-label="Menú principal">
+      <a href="./index.html" class="nav-tab active" aria-current="page">
+        <span aria-hidden="true">💼</span>
+        <span>OFERTAS</span>
+      </a>
+      <a href="./index.html#cursos" class="nav-tab" id="tab-cursos">
+        <span aria-hidden="true">🎓</span>
+        <span>CURSOS</span>
+      </a>
+      <a href="./oferta.html" class="nav-tab">
+        <span aria-hidden="true">📄</span>
+        <span>POSTULACIONES</span>
+      </a>
+      <a href="./asistente.html" class="nav-tab">
+        <span aria-hidden="true">👤</span>
+        <span>PERFIL</span>
+      </a>
+    </nav>
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

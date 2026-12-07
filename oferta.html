@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo | Detalle de Oferta</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido</a>
+
+  <!-- Encabezado exacto al boceto 2: "< DETALLE DE OFERTA" + Guardar y Compartir -->
+  <header class="app-header">
+    <div class="container header-s2">
+      <div class="s2-left">
+        <a href="./index.html" class="back-arrow" aria-label="Volver a ofertas">&lsaquo;</a>
+        <h1>DETALLE DE OFERTA</h1>
+      </div>
+      <div class="s2-actions">
+        <button type="button" class="icon-btn" id="btn-save-offer" aria-pressed="false" aria-label="Guardar oferta">🔖</button>
+        <button type="button" class="icon-btn" id="btn-share-offer" aria-label="Compartir oferta">🔗</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content">
+    <div id="status-announcer" class="status-banner" role="status" aria-live="polite"></div>
+
+    <div class="cards-grid">
+      <!-- Bloque superior exacto al boceto 2: Logo Datalytics + ANALISTA DE DATOS. / DATA ANALYTICS . SAN ISIDRO + Chips 6000 | REMOTO | EPS -->
+      <section aria-labelledby="job-heading" class="job-header-block">
+        <div class="job-main-row">
+          <img src="./assets/logo-datalytics.png" alt="Logo de Datalytics" class="job-logo-sq">
+          <div>
+            <h2 id="job-heading">ANALISTA DE DATOS.</h2>
+            <p class="job-sub">DATA ANALYTICS . SAN ISIDRO</p>
+          </div>
+        </div>
+
+        <div class="job-chips-row">
+          <span class="meta-chip">💵 6000</span>
+          <span class="meta-chip">🏠 REMOTO</span>
+          <span class="meta-chip">🤍 EPS</span>
+        </div>
+      </section>
+
+      <!-- Tarjeta central exacta al boceto 2: "CUMPLES 3 de 4 requisitos" + lista ✔/✖ + "Verificación con IA" -->
+      <section aria-labelledby="req-heading" class="card req-card">
+        <h2 id="req-heading" class="req-title">CUMPLES <strong>3 de 4</strong> requisitos</h2>
+
+        <ul class="req-checklist">
+          <li>
+            <span class="chk-icon ok" aria-hidden="true">✔</span>
+            <span><strong>Cumple:</strong> 5 años en análisis de datos</span>
+          </li>
+          <li>
+            <span class="chk-icon ok" aria-hidden="true">✔</span>
+            <span><strong>Cumple:</strong> SQL y Python</span>
+          </li>
+          <li>
+            <span class="chk-icon ok" aria-hidden="true">✔</span>
+            <span><strong>Cumple:</strong> Inglés Intermedio</span>
+          </li>
+          <li id="req-item-4">
+            <span class="chk-icon no" aria-hidden="true">✖</span>
+            <span><strong>Falta:</strong> Certificación Power BI</span>
+          </li>
+        </ul>
+
+        <div class="req-footer-row">
+          <span class="verif-ia-label">Verificación con IA</span>
+          <button type="button" class="btn-link-sm" id="btn-fix-req">Corregir dato</button>
+        </div>
+      </section>
+    </div>
+
+    <!-- Barra exacta al boceto 2: "Cierra en 3 días | Recordarme [toggle]" -->
+    <section aria-label="Plazo y recordatorio" class="card reminder-row">
+      <span class="cierra-txt">Cierra en 3 días</span>
+      <span class="divider-v" aria-hidden="true">|</span>
+      <label class="toggle-wrap" for="chk-recordarme">
+        <span>Recordarme</span>
+        <input type="checkbox" id="chk-recordarme" role="switch" aria-checked="false">
+      </label>
+    </section>
+
+    <!-- Par de botones exacto al boceto 2: [⚖️ Comparar] y [Postular] (10% Violeta) -->
+    <div class="two-btns-row">
+      <button type="button" class="btn btn-compare" id="btn-comparar" aria-expanded="false" aria-controls="panel-comparar">
+        ⚖️ Comparar
+      </button>
+      <button type="button" class="btn btn-primary" id="btn-postular-s2">
+        Postular
+      </button>
+    </div>
+
+    <!-- Tabla comparativa desplegable al pulsar Comparar -->
+    <section id="panel-comparar" class="card" hidden>
+      <div class="req-footer-row">
+        <h2>Comparar ofertas (2)</h2>
+        <button type="button" class="btn-link-sm" id="btn-cerrar-comp">Cerrar</button>
+      </div>
+      <div class="table-scroll">
+        <table class="simple-table">
+          <thead>
+            <tr>
+              <th>Criterio</th>
+              <th>Analista de Datos (Datalytics)</th>
+              <th>BI Analyst (Marka)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th>Salario</th><td>6000</td><td>5200</td></tr>
+            <tr><th>Modalidad</th><td>Remoto</td><td>Híbrido</td></tr>
+            <tr><th>Ubicación</th><td>San Isidro</td><td>Miraflores</td></tr>
+            <tr><th>Beneficios</th><td>EPS</td><td>EPS + Bono</td></tr>
+            <tr><th>Crecimiento</th><td>Data Lead</td><td>Senior BI</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Caja inferior vacía/seguimiento del boceto 2 (Estado de postulación) -->
+    <section aria-label="Estado de postulación" class="card tracking-box">
+      <ol class="mini-steps">
+        <li class="done">✔ Enviada</li>
+        <li class="curr">En revisión</li>
+        <li>Entrevista</li>
+        <li>Resultado</li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- Diálogo accesible de confirmación de postulación -->
+  <dialog id="modal-postular" class="clean-dialog" aria-labelledby="dlg-title">
+    <form method="dialog">
+      <h2 id="dlg-title">Confirmar postulación</h2>
+      <p>¿Deseas enviar tu postulación a <strong>Analista de Datos</strong> en Datalytics?</p>
+      <div class="dialog-btns">
+        <button type="button" class="btn btn-dismiss" id="btn-cancelar-dlg">Cancelar</button>
+        <button type="submit" class="btn btn-primary" id="btn-confirmar-dlg">Confirmar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Botón flotante IA -->
+  <a href="./asistente.html" class="fab-group" aria-label="Abrir asistente con IA">
+    <span class="fab-circle-ia">✨<br>IA</span>
+  </a>
+
+  <!-- Menú inferior fijo exacto al boceto: Ofertas | Cursos | Postulaciones | Perfil -->
+  <footer class="bottom-nav-bar">
+    <nav class="bottom-nav" aria-label="Menú principal">
+      <a href="./index.html" class="nav-tab">
+        <span aria-hidden="true">💼</span>
+        <span>Ofertas</span>
+      </a>
+      <a href="./index.html#cursos" class="nav-tab">
+        <span aria-hidden="true">🎓</span>
+        <span>Cursos</span>
+      </a>
+      <a href="./oferta.html" class="nav-tab active" aria-current="page">
+        <span aria-hidden="true">📄</span>
+        <span>Postulaciones</span>
+      </a>
+      <a href="./asistente.html" class="nav-tab">
+        <span aria-hidden="true">👤</span>
+        <span>Perfil</span>
+      </a>
+    </nav>
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
